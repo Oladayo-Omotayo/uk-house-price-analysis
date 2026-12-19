@@ -1,0 +1,10 @@
+# Raw and processed data are downloaded/generated locally, never committed
+data/raw/
+data/processed/
+*.csv.part
+
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,305 @@
+{
+  "data": {
+    "rows_in_sample": 434631,
+    "rows_after_price_filter": 434584,
+    "rows_removed_by_price_filter": 47
+  },
+  "period": "2026-01-01 to 2026-09-30 (transfer date)",
+  "price": {
+    "median": 290000.0,
+    "mean": 358814.2419831379,
+    "p25": 199995.0,
+    "p75": 427727.5,
+    "p95": 800000.0
+  },
+  "by_property_type": {
+    "Detached": {
+      "n": 107698,
+      "median": 420000.0
+    },
+    "Semi-detached": {
+      "n": 132625,
+      "median": 275000.0
+    },
+    "Terraced": {
+      "n": 124880,
+      "median": 240000.0
+    },
+    "Flat / maisonette": {
+      "n": 69381,
+      "median": 225000.0
+    }
+  },
+  "by_tenure": {
+    "Freehold": {
+      "n": 344615,
+      "median": 310000.0
+    },
+    "Leasehold": {
+      "n": 89969,
+      "median": 220000.0
+    }
+  },
+  "new_build": {
+    "n": 1690,
+    "share": 0.003888776393056348,
+    "median_new": 390000.0,
+    "median_established": 290000.0
+  },
+  "new_build_premium_by_type_pct": {
+    "Detached": 2.379761904761901,
+    "Flat / maisonette": 83.04808988764046,
+    "Semi-detached": 15.727272727272723,
+    "Terraced": 25.0
+  },
+  "county_highest": {
+    "WINDSOR AND MAIDENHEAD": {
+      "n": 1045,
+      "median": 518000.0
+    },
+    "GREATER LONDON": {
+      "n": 44452,
+      "median": 515000.0
+    },
+    "SURREY": {
+      "n": 9737,
+      "median": 500000.0
+    },
+    "WOKINGHAM": {
+      "n": 1416,
+      "median": 475000.0
+    },
+    "BUCKINGHAMSHIRE": {
+      "n": 4045,
+      "median": 463125.0
+    }
+  },
+  "county_lowest": {
+    "STOKE-ON-TRENT": {
+      "n": 1665,
+      "median": 160000.0
+    },
+    "HARTLEPOOL": {
+      "n": 743,
+      "median": 155000.0
+    },
+    "CITY OF KINGSTON UPON HULL": {
+      "n": 1696,
+      "median": 140000.0
+    },
+    "COUNTY DURHAM": {
+      "n": 4194,
+      "median": 140000.0
+    },
+    "BLACKPOOL": {
+      "n": 1161,
+      "median": 140000.0
+    }
+  },
+  "district_highest": {
+    "KENSINGTON AND CHELSEA": {
+      "n": 784,
+      "median": 1002999.5
+    },
+    "CITY OF WESTMINSTER": {
+      "n": 1017,
+      "median": 765000.0
+    },
+    "RICHMOND UPON THAMES": {
+      "n": 1478,
+      "median": 720000.0
+    },
+    "CAMDEN": {
+      "n": 1012,
+      "median": 708750.0
+    },
+    "HAMMERSMITH AND FULHAM": {
+      "n": 1062,
+      "median": 670000.0
+    }
+  },
+  "district_lowest": {
+    "BLACKPOOL": {
+      "n": 1161,
+      "median": 140000.0
+    },
+    "COUNTY DURHAM": {
+      "n": 4194,
+      "median": 140000.0
+    },
+    "BLAENAU GWENT": {
+      "n": 409,
+      "median": 140000.0
+    },
+    "CITY OF KINGSTON UPON HULL": {
+      "n": 1696,
+      "median": 140000.0
+    },
+    "BURNLEY": {
+      "n": 814,
+      "median": 139975.0
+    }
+  },
+  "monthly": [
+    {
+      "month": 1,
+      "n": 49348,
+      "median": 295000.0,
+      "mean": 369824.2342,
+      "new_build_share": 0.0184
+    },
+    {
+      "month": 2,
+      "n": 50586,
+      "median": 288000.0,
+      "mean": 355549.6922,
+      "new_build_share": 0.0033
+    },
+    {
+      "month": 3,
+      "n": 53975,
+      "median": 287000.0,
+      "mean": 355311.6102,
+      "new_build_share": 0.0041
+    },
+    {
+      "month": 4,
+      "n": 46394,
+      "median": 290000.0,
+      "mean": 363096.0903,
+      "new_build_share": 0.0026
+    },
+    {
+      "month": 5,
+      "n": 49513,
+      "median": 290000.0,
+      "mean": 358208.4393,
+      "new_build_share": 0.0018
+    },
+    {
+      "month": 6,
+      "n": 49097,
+      "median": 290000.0,
+      "mean": 357197.7097,
+      "new_build_share": 0.002
+    },
+    {
+      "month": 7,
+      "n": 50638,
+      "median": 290000.0,
+      "mean": 356303.3327,
+      "new_build_share": 0.0009
+    },
+    {
+      "month": 8,
+      "n": 44977,
+      "median": 300000.0,
+      "mean": 359816.0126,
+      "new_build_share": 0.0005
+    },
+    {
+      "month": 9,
+      "n": 40056,
+      "median": 295000.0,
+      "mean": 353912.9708,
+      "new_build_share": 0.0004
+    }
+  ],
+  "n_districts": 318,
+  "n_counties": 113,
+  "n_towns": 1141,
+  "modelling": {
+    "train_rows": 349551,
+    "test_rows": 85033,
+    "metrics": [
+      {
+        "model": "Baseline (train median)",
+        "r2_log_price": -0.0018033624793603042,
+        "mae_gbp": 158632.04809897335,
+        "rmse_gbp": 276774.6327644497,
+        "median_abs_pct_error": 35.55555555555563
+      },
+      {
+        "model": "Ridge linear (no location)",
+        "r2_log_price": 0.17357742616493566,
+        "mae_gbp": 143661.6364057724,
+        "rmse_gbp": 261362.21858728683,
+        "median_abs_pct_error": 33.01159962526832
+      },
+      {
+        "model": "Ridge linear (+ location)",
+        "r2_log_price": 0.6353869469122733,
+        "mae_gbp": 96663.45999138095,
+        "rmse_gbp": 194582.46556767763,
+        "median_abs_pct_error": 20.30164749014622
+      },
+      {
+        "model": "Random forest (+ location)",
+        "r2_log_price": 0.6762532374390071,
+        "mae_gbp": 90944.7347584582,
+        "rmse_gbp": 179223.53900884624,
+        "median_abs_pct_error": 18.768683956727386
+      },
+      {
+        "model": "Hist. gradient boosting (+ location)",
+        "r2_log_price": 0.6762175617705801,
+        "mae_gbp": 91057.6264499715,
+        "rmse_gbp": 179539.73280861045,
+        "median_abs_pct_error": 18.736180809714917
+      }
+    ],
+    "best_model": "Random forest (+ location)",
+    "linear_coefficients": {
+      "property_type_D": 0.4662053686857446,
+      "property_type_F": -0.424039398179809,
+      "property_type_S": 0.07473580589459783,
+      "property_type_T": -0.11690177625643357,
+      "duration_F": 0.05443374526157973,
+      "duration_L": -0.05443374525932876,
+      "new_build": 0.012151358019508608,
+      "month": -0.010464399323792492,
+      "month_sin": -0.0034659071596354865,
+      "month_cos": -0.008401353253753057,
+      "district_te": 0.21495883779198993,
+      "county_te": -0.01636651039480451,
+      "town_city_te": 0.24752494309354262
+    },
+    "rf_importance_grouped": {
+      "town_city_te": 0.49347989835333045,
+      "property_type": 0.2835449551091163,
+      "district_te": 0.11590797487418428,
+      "duration": 0.06624187289480356,
+      "county_te": 0.02774595662477728,
+      "month_sin": 0.004435956620870349,
+      "month": 0.004396624719321646,
+      "month_cos": 0.00397318159404408,
+      "new_build": 0.0002735792095519631
+    },
+    "best_model_error_by_type": {
+      "Detached": {
+        "n": 21697.0,
+        "median_price": 421000.0,
+        "mae": 137627.71637623417,
+        "median_abs_pct_error": 21.419514896907206
+      },
+      "Flat / maisonette": {
+        "n": 12771.0,
+        "median_price": 225000.0,
+        "mae": 84884.8618854161,
+        "median_abs_pct_error": 21.9854042556699
+      },
+      "Semi-detached": {
+        "n": 25936.0,
+        "median_price": 280000.0,
+        "mae": 72934.0918186538,
+        "median_abs_pct_error": 16.656245187720238
+      },
+      "Terraced": {
+        "n": 24629.0,
+        "median_price": 245000.0,
+        "mae": 71927.88549894719,
+        "median_abs_pct_error": 17.451210934059784
+      }
+    }
+  }
+}

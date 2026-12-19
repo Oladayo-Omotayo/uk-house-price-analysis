@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="150" viewBox="0 0 980 150" role="img" aria-label="Workflow: download official sales data, clean and filter, explore patterns, train price models, test on later months, report findings">
+  <style>
+    .box { fill: #eef3fa; stroke: #4C72B0; stroke-width: 1.5; rx: 10; }
+    .title { font-family: sans-serif; font-size: 15px; font-weight: bold; fill: #1a1a1a; text-anchor: middle; }
+    .sub { font-family: sans-serif; font-size: 11.5px; fill: #444; text-anchor: middle; }
+    .arrow { stroke: #4C72B0; stroke-width: 2; fill: none; marker-end: url(#head); }
+  </style>
+  <defs>
+    <marker id="head" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#4C72B0"/>
+    </marker>
+  </defs>
+  <g>
+    <rect class="box" x="5" y="35" width="145" height="80" rx="10"/>
+    <text class="title" x="77" y="68">1. Get the data</text>
+    <text class="sub" x="77" y="88">Official Land Registry</text>
+    <text class="sub" x="77" y="103">sales records</text>
+  </g>
+  <path class="arrow" d="M152 75 H172"/>
+  <g>
+    <rect class="box" x="175" y="35" width="145" height="80" rx="10"/>
+    <text class="title" x="247" y="68">2. Clean it</text>
+    <text class="sub" x="247" y="88">Keep standard sales,</text>
+    <text class="sub" x="247" y="103">drop addresses</text>
+  </g>
+  <path class="arrow" d="M322 75 H342"/>
+  <g>
+    <rect class="box" x="345" y="35" width="145" height="80" rx="10"/>
+    <text class="title" x="417" y="68">3. Explore</text>
+    <text class="sub" x="417" y="88">Prices by area, type,</text>
+    <text class="sub" x="417" y="103">tenure and month</text>
+  </g>
+  <path class="arrow" d="M492 75 H512"/>
+  <g>
+    <rect class="box" x="515" y="35" width="145" height="80" rx="10"/>
+    <text class="title" x="587" y="68">4. Build models</text>
+    <text class="sub" x="587" y="88">Learn from</text>
+    <text class="sub" x="587" y="103">Jan–Jul 2026 sales</text>
+  </g>
+  <path class="arrow" d="M662 75 H682"/>
+  <g>
+    <rect class="box" x="685" y="35" width="145" height="80" rx="10"/>
+    <text class="title" x="757" y="68">5. Test honestly</text>
+    <text class="sub" x="757" y="88">Predict Aug–Sep sales</text>
+    <text class="sub" x="757" y="103">the models never saw</text>
+  </g>
+  <path class="arrow" d="M832 75 H852"/>
+  <g>
+    <rect class="box" x="855" y="35" width="120" height="80" rx="10"/>
+    <text class="title" x="915" y="68">6. Report</text>
+    <text class="sub" x="915" y="88">Charts, tables</text>
+    <text class="sub" x="915" y="103">and takeaways</text>
+  </g>
+</svg>
