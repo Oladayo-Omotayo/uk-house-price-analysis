@@ -241,10 +241,10 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 python src/download_data.py   # downloads pp-2026.csv (~93 MB), builds sample
-python src/analysis.py        # EDA tables, figures (PNG+SVG), models, summary.json
+python src/analysis.py        # EDA tables, figures, models, summary.json
 ```
 
-Outputs: `figures/*.svg` (embedded above; PNG copies alongside),
+Outputs: `figures/*.svg` (embedded above),
 `results/*.csv` aggregate tables and `results/summary.json` with every
 number quoted in this README. A different year/window can be analysed with
 `python src/download_data.py --year 2025 --end-month 12` (the analysis
@@ -260,7 +260,7 @@ script's input path and split months would then need updating).
 │   ├── download_data.py     # fetch + filter Price Paid Data
 │   ├── analysis.py          # EDA, figures, modelling
 │   └── analysis.R           # companion R analysis (base R; see note below)
-├── figures/                 # PNG + SVG figures
+├── figures/                 # SVG figures
 ├── results/                 # aggregate CSV tables + summary.json
 └── data/                    # git-ignored: raw/ + processed/ (downloaded)
 ```
