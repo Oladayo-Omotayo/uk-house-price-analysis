@@ -14,7 +14,7 @@ prices — and how accurately a price can be estimated from the basic facts
 recorded for each sale.
 
 **The data.** HM Land Registry Price Paid Data: the official record of
-property sales. I analysed **434,631 real sales** completed between
+property sales. I analysed **434,584 standard (Category A) sales** after removing 47 implausible prices, from 434,631 completed between
 January and September 2026. For each sale the data records the price, date,
 property type (detached, semi-detached, terraced, flat), whether it was a
 new build, freehold or leasehold, and the town, district and county.
@@ -245,7 +245,7 @@ python src/analysis.py        # EDA tables, figures, models, summary.json
 ```
 
 Outputs: `figures/*.svg` (embedded above),
-`results/*.csv` aggregate tables and `results/summary.json` with every
+`results/*.csv` aggregate tables and `results/summary.json` with most
 number quoted in this README. A different year/window can be analysed with
 `python src/download_data.py --year 2025 --end-month 12` (the analysis
 script's input path and split months would then need updating).
