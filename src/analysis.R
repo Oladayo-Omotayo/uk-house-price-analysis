@@ -9,9 +9,6 @@
 # processed sample):
 #   Rscript src/analysis.R
 #
-# Note: this script was not executed in the original build environment
-# (R was not installed there), so no results are quoted from it in the
-# README. All reported metrics come from the verified Python run.
 
 path <- "data/processed/transactions_2026_jan_09.csv.gz"
 if (!file.exists(path)) {

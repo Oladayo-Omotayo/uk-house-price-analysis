@@ -1,4 +1,4 @@
-# UK House Price Analysis
+# House Price Analysis: England and Wales
 
 > **Author:** Oladayo Omotayo — MSc Data Science, University of Aberdeen.
 > Portfolio project targeting graduate data science roles.
