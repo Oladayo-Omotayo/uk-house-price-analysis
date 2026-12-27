@@ -269,9 +269,9 @@ script's input path and split months would then need updating).
 
 `src/analysis.R` (base R, no packages) reproduces the headline medians and a
 log-price regression from the processed sample: `Rscript src/analysis.R`.
-It was not executed in the original build environment, where R was not
-installed, so no numbers in this README come from it — every quoted figure
-is from the verified Python run.
+Run and verified on 27 December 2026: 434,584 sales, median GBP 290,000,
+mean GBP 358,814, log-price regression R-squared 0.1715 without location.
+Headline figures in this README are from the verified Python run.
 
 ## Author
 
